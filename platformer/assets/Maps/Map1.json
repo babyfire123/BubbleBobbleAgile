@@ -60,12 +60,30 @@
  "tileheight":8,
  "tilesets":[
         {
+         "columns":56,
          "firstgid":1,
-         "source":"NES - Bubble Bobble - Miscellaneous - Level Tiles.tsx"
+         "image":"NES - Bubble Bobble - Miscellaneous - Level Tiles.png",
+         "imageheight":538,
+         "imagewidth":455,
+         "margin":0,
+         "name":"NES - Bubble Bobble - Miscellaneous - Level Tiles",
+         "spacing":0,
+         "tilecount":3752,
+         "tileheight":8,
+         "tilewidth":8
         }, 
         {
+         "columns":32,
          "firstgid":3753,
-         "source":"NES - Bubble Bobble - Stages - Stage 01.tsx"
+         "image":"NES - Bubble Bobble - Stages - Stage 01.png",
+         "imageheight":264,
+         "imagewidth":260,
+         "margin":2,
+         "name":"NES - Bubble Bobble - Stages - Stage 01",
+         "spacing":0,
+         "tilecount":1024,
+         "tileheight":8,
+         "tilewidth":8
         }],
  "tilewidth":8,
  "type":"map",
